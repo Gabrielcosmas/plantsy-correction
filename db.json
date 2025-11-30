@@ -1,0 +1,14 @@
+{
+  "plants": [
+    { "id": 1, "name": "Aloe Vera", "image": "https://images.unsplash.com/photo-1617196034134-2ff2727cb3f3?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 10.99 },
+    { "id": 2, "name": "ZZ Plant", "image": "https://images.unsplash.com/photo-1618238216036-8d07f6b80b07?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 25.99 },
+    { "id": 3, "name": "Snake Plant", "image": "https://images.unsplash.com/photo-1596517015176-05c2c44b0a5b?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 15.49 },
+    { "id": 4, "name": "Peace Lily", "image": "https://images.unsplash.com/photo-1617051139435-7f4c7c2f2d91?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 18.00 },
+    { "id": 5, "name": "Fiddle Leaf Fig", "image": "https://images.unsplash.com/photo-1618195489537-2eebf1442d84?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 35.75 },
+    { "id": 6, "name": "Monstera", "image": "https://images.unsplash.com/photo-1618219972184-9e4de9e8ee60?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 28.50 },
+    { "id": 7, "name": "Pothos", "image": "https://images.unsplash.com/photo-1618238130580-2c7853b7bb0c?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 12.99 },
+    { "id": 8, "name": "Rubber Plant", "image": "https://images.unsplash.com/photo-1618238314207-6ff1e44c1876?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 22.99 },
+    { "id": 9, "name": "Succulent Mix", "image": "https://images.unsplash.com/photo-1618238221043-f6c2a49b3e01?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 8.50 },
+    { "id": 10, "name": "Cactus", "image": "https://images.unsplash.com/photo-1618238124826-2cc88c4d0e0c?crop=entropy&cs=tinysrgb&fit=max&w=100&h=100&q=80", "price": 9.99 }
+  ]
+}
